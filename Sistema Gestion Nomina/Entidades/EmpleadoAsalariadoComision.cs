@@ -7,7 +7,6 @@
         {
             var comision = base.CalcularPago();
             var bonificacion = SalarioBase * PorcentajeBonificacion;
-            Console.WriteLine($"Salario ={SalarioBase} + {bonificacion} + {comision}");
             return SalarioBase + bonificacion + comision;
         }
     }

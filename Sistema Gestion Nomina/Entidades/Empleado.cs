@@ -6,8 +6,6 @@
         public string? Nombre { get; set; }
         public decimal SalarioBase { get; set; }
 
-        public abstract decimal CalcularPago();
-
         public override string ToString()
         {
             return $"Empleado: {Nombre}, Salario Base: {SalarioBase:C}";
